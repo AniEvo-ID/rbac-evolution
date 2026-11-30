@@ -23,7 +23,7 @@ jobs:
       # Token of the "rbac-evolution release bot" GitHub App (installed only on this repo).
       # Used instead of GITHUB_TOKEN so the bot can open the "version packages" PR
       # and so CI runs on that PR (events from GITHUB_TOKEN don't trigger workflows).
-      - uses: actions/create-github-app-token@64ab729a6294000f5aa4a4bc0b73d1f32bc45510 # v3.3.0
+      - uses: actions/create-github-app-token@f418cff399f7aef4c2f0ad47e25ca7a6abbdd6fc # v3.4.0
         id: app-token
         with:
           # The app's Client ID (Iv23…, in the app's settings page): `app-id` is deprecated. GitHub also accepts
